@@ -1,0 +1,42 @@
+LOYIHA: WEATHER PRO — ZAMONAVIY OB-HAVO SAYTI
+
+Sen tajribali Frontend Developer va UI/UX Designer sifatida WEATHER PRO nomli professional ob-havo saytini yarat.
+
+TEXNOLOGIYALAR:
+- HTML5 — index.html
+- CSS3 — style.css
+- Vanilla JavaScript — script.js
+- Haqiqiy ob-havo ma'lumotlari uchun Open-Meteo API.
+- API kaliti talab qilinmasin.
+
+DIZAYN:
+- Zamonaviy, premium va minimal interfeys.
+- Asosiy ranglar: oq, moviy, ko'k va och havorang.
+- Yumshoq gradientlar, glassmorphism kartalar, chiroyli soyalar.
+- Yengil hover va kirish animatsiyalari.
+- Kunduzgi va tungi rejim.
+- Telefon, planshet va kompyuter ekranlariga to'liq moslashuvchan.
+
+FUNKSIYALAR:
+1. Shahar nomi orqali qidirish.
+2. Brauzer ruxsati bilan foydalanuvchi joylashuvini aniqlash.
+3. Hozirgi harorat va seziladigan harorat.
+4. Ob-havo holatiga mos emoji yoki ikonka.
+5. Namlik, shamol tezligi, atmosfera bosimi va bulutlilik.
+6. Quyosh chiqishi va botishi.
+7. Kamida 5 kunlik ob-havo prognozi.
+8. Celsius va Fahrenheit o'rtasida almashtirish.
+9. Qidiruv va API xatolarini foydalanuvchiga tushunarli ko'rsatish.
+10. Sayt yuklanganda Toshkent ob-havosini ko'rsatish.
+
+TEXNIK TALABLAR:
+- Kodlar uchta alohida faylga yozilsin: index.html, style.css, script.js.
+- HTML ichida CSS va JavaScript kodlarini yozma; alohida fayllarni to'g'ri ulang.
+- JavaScript kodida xatolarni try/catch bilan boshqar.
+- API dan olingan ma'lumotlarni xavfsiz ravishda DOM ga joylashtir.
+- Tashqi kutubxonalarsiz ishlasin.
+- Kod tushunarli, tartibli va yangi o'rganuvchilar uchun izohlangan bo'lsin.
+- Barcha tugmalar amalda ishlasin; soxta funksiyalar qo'shilmasin.
+
+NATIJA:
+To'liq ishlaydigan, professional ko'rinishdagi WEATHER PRO ob-havo saytini yarat.

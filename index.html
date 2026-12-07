@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d6efd">
+  <title>Weather Pro — Ob-havo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Weather Pro bosh sahifa">
+      <span class="brand-icon">☀</span>
+      <span>weather<span class="brand-light">pro</span></span>
+    </a>
+    <div class="header-actions">
+      <span class="live-status"><i></i> Jonli ob-havo</span>
+      <button class="icon-button" id="unitBtn" title="Harorat birligini almashtirish">°C</button>
+      <button class="icon-button" id="themeBtn" title="Rang rejimini almashtirish" aria-label="Rang rejimi">☾</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">OB-HAVO MA'LUMOTLARI</p>
+      <h1>Bugungi ob-havoni <span>kashf eting.</span></h1>
+      <p class="intro-text">Dunyoning istalgan nuqtasidagi ob-havo va kelgusi kunlar prognozi.</p>
+    </section>
+
+    <section class="search-row" aria-label="Shaharni qidirish">
+      <div class="search-box">
+        <span class="search-symbol">⌕</span>
+        <input id="cityInput" type="search" placeholder="Shahar nomini kiriting..." autocomplete="off">
+        <button id="searchBtn" class="search-button">Qidirish <span>→</span></button>
+      </div>
+      <button id="locationBtn" class="location-button" title="Joylashuvimni aniqlash">
+        <span>◎</span><span class="location-label">Joylashuvim</span>
+      </button>
+    </section>
+    <p id="message" class="message" role="status">Masalan: Toshkent, Samarqand yoki London</p>
+
+    <section class="weather-layout">
+      <article class="current-card glass">
+        <div class="card-topline">
+          <div>
+            <p class="mini-label">HOZIRGI OB-HAVO</p>
+            <h2 id="cityName">Toshkent, O‘zbekiston</h2>
+            <p id="currentDate" class="muted">Ma'lumot yuklanmoqda...</p>
+          </div>
+          <span class="live-pill"><i></i> LIVE</span>
+        </div>
+
+        <div class="current-main">
+          <div class="temperature-wrap">
+            <div class="temperature"><span id="temperature">--</span><sup id="degree">°C</sup></div>
+            <p id="condition" class="condition">Ob-havo aniqlanmoqda</p>
+            <p class="feels">His qilinadi: <strong id="feelsLike">--°</strong></p>
+          </div>
+          <div class="weather-art" id="weatherArt" aria-hidden="true">☀️</div>
+        </div>
+
+        <div class="current-divider"></div>
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-icon">💧</span>
+            <div><small>Namlik</small><strong id="humidity">--%</strong></div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon">💨</span>
+            <div><small>Shamol</small><strong id="wind">-- km/soat</strong></div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon">🌡️</span>
+            <div><small>Bosim</small><strong id="pressure">-- hPa</strong></div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon">☁️</span>
+            <div><small>Bulutlilik</small><strong id="cloud">--%</strong></div>
+          </div>
+        </div>
+      </article>
+
+      <aside class="side-column">
+        <article class="sun-card glass">
+          <div class="section-heading">
+            <div><p class="mini-label">QUYOSH VAQTI</p><h3>Kun davomiyligi</h3></div>
+            <span class="sun-icon">🌅</span>
+          </div>
+          <div class="sun-times">
+            <div><span>🌄 Quyosh chiqishi</span><strong id="sunrise">--:--</strong></div>
+            <div><span>🌇 Quyosh botishi</span><strong id="sunset">--:--</strong></div>
+          </div>
+          <div class="sun-track"><span id="sunProgress"></span></div>
+          <p class="sun-caption" id="dayLength">Kun davomiyligi hisoblanmoqda</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-icon">✨</span>
+          <div><strong>Ob-havo maslahati</strong><p id="weatherTip">Bugungi ob-havoga mos kiyim tanlashni unutmang.</p></div>
+        </article>
+      </aside>
+    </section>
+
+    <section class="forecast-section">
+      <div class="section-title">
+        <div><p class="mini-label">OLDINDAN REJALASHTIRING</p><h2>5 kunlik prognoz</h2></div>
+        <span class="forecast-note">Keyingi kunlar</span>
+      </div>
+      <div class="forecast-grid" id="forecastGrid">
+        <div class="forecast-loading">Prognoz yuklanmoqda...</div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-brand"><span>☀</span> WEATHER PRO</div>
+      <p>Ob-havo ma'lumotlari Open-Meteo orqali taqdim etiladi.</p>
+      <p class="copyright">© <span id="year"></span> Weather Pro. Barcha huquqlar himoyalangan.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
